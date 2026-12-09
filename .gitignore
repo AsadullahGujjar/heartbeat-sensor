@@ -1,0 +1,4 @@
+__pycache__/
+*.pyc
+data/log.csv
+data/background.json
