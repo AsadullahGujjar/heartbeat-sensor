@@ -1,0 +1,14 @@
+{
+    "port": "/dev/serial0",
+    "baudrate": 256000,
+    "range_mm": 6000,
+    "pulse_ms": 1000,
+    "log_file": "data/log.csv",
+    "fullscreen": false,
+    "still_seconds": 5,
+    "still_tolerance_mm": 10,
+    "zone_radius_mm": 300,
+    "calibration_seconds": 10,
+    "background_file": "data/background.json",
+    "flip_left_right": false
+}
